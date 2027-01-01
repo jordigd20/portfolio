@@ -24,7 +24,7 @@ const { notFoundError = false } = Astro.props;
   <div class="container flex flex-col sm:flex-row items-center justify-center sm:justify-between">
     <div class="flex flex-col sm:flex-row sm:gap-3 text-center">
       <p class="text-muted-foreground sm:mb-0">
-       <Fragment set:html={t('footer.title')}>
+        <Fragment set:html={t('footer.title')} />
       </p>
       {
         notFoundError && (
