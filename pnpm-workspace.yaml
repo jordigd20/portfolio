@@ -1,0 +1,4 @@
+onlyBuiltDependencies:
+  - esbuild@0.21.5
+  - sharp@0.33.4
+strictDepBuilds: true
