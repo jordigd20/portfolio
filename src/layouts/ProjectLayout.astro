@@ -63,7 +63,7 @@ const lang = getLangFromUrl(Astro.url);
         </div>
       </div>
 
-      <div class="swiper flex flex-wrap gap-1 my-4 rounded-md shadow-sm">
+      <div class="swiper my-4 rounded-md shadow-xs">
         <div class="swiper-wrapper pswp-gallery" id="gallery">
           {
             frontmatter.assets.map(({ url, alt }: any, index: number) => (
@@ -170,6 +170,9 @@ const lang = getLangFromUrl(Astro.url);
 
     <style define:vars={{ width: frontmatter.width.string, height: frontmatter.height.string }}>
       .swiper {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
         max-width: var(--width);
         max-height: var(--height);
       }

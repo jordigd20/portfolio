@@ -40,7 +40,7 @@ const { navLinks, socialLinks } = Astro.props;
     </a>
 
     <button
-      class="absolute text-primary right-4 top-4 rounded-md transition-opacity opacity-70 ring-offset-background focus:outline-none focus:ring-2 focus:ring-offset-2 hover:opacity-100"
+      class="absolute text-primary right-4 top-4 rounded-md transition-opacity opacity-70 ring-offset-background focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 hover:opacity-100"
       id="closeMobileNavBtn"
     >
       <Close />
@@ -79,7 +79,7 @@ const { navLinks, socialLinks } = Astro.props;
       <div class="flex items-center gap-1">
         <button
           id="toggleThemeMobileBtn"
-          class="text-primary py-1 px-1 border border-border rounded-md transition-[background-color] shadow-sm hover:bg-accent"
+          class="text-primary py-1 px-1 border border-border rounded-md transition-[background-color] shadow-xs hover:bg-accent"
           aria-label={t('aria-label.nav.theme')}
         >
           <Light id="light-icon" class="theme-icon hidden" />

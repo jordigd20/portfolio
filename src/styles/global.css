@@ -1,9 +1,86 @@
-/* Global variables */
 @import '@fontsource-variable/onest';
+@import 'tailwindcss' source(none);
+@source '../';
 
-@tailwind base;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-textColor: var(--primary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-flexible-green: var(--flexible-green);
+  --color-link: var(--link);
+  --color-link-hover: var(--link-hover);
+  --color-border: var(--border);
+}
+
+@theme {
+  --font-sans: 'Onest Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --breakpoint-xxxs: 20rem;
+  --breakpoint-xxs: 23.75rem;
+  --breakpoint-xs: 30rem;
+  --animate-slide-in: slide-in 300ms cubic-bezier(0.6, 0.6, 0, 1);
+  --animate-slide-out: slide-out 300ms cubic-bezier(0.6, 0.6, 0, 1);
+  --animate-fade-in-up: fade-in-up 350ms ease-out;
+  --animate-cursor: cursor 1s step-end infinite;
+
+  @keyframes slide-in {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
+
+  @keyframes slide-out {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+
+  @keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(100px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes cursor {
+    from, to { border-right-color: transparent; }
+    50% { border-right-color: var(--flexible-green); }
+  }
+}
+
+@utility container {
+  margin-inline: auto;
+  max-width: none;
+  padding-inline: 1rem;
+
+  @media (width >= 80rem) {
+    max-width: 80rem;
+    padding-inline: 2rem;
+  }
+}
+
+@utility list-revert {
+  list-style-type: revert;
+}
 
 @layer base {
+  *, ::before, ::after, ::backdrop, ::file-selector-button {
+    border-color: #e5e7eb;
+  }
+
+  input::placeholder, textarea::placeholder {
+    color: #9ca3af;
+  }
+
+  button:not(:disabled), [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+
+  dialog {
+    margin: auto;
+  }
+
   :root {
     --background: #ffffff;
     --primary: #273449;

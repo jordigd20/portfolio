@@ -17,7 +17,7 @@ const path = pathname.includes('/en/') ? pathname.replace('/en/', '/') : pathnam
 
 <button
   id={buttonId}
-  class="text-primary py-[5px] px-[5px] border border-border rounded-md transition-[background-color] shadow-sm"
+  class="text-primary py-[5px] px-[5px] border border-border rounded-md transition-[background-color] shadow-xs"
   class:list={isMobile
     ? 'hover:bg-accent focus:bg-accent'
     : 'hover:bg-background dark:hover:bg-accent'}
@@ -30,7 +30,7 @@ const path = pathname.includes('/en/') ? pathname.replace('/en/', '/') : pathnam
 <ul
   id={menuId}
   role="menu"
-  class="hidden bg-background absolute right-0 top-[38px] w-max h-max p-1 rounded-md shadow-sm space-y-1"
+  class="hidden bg-background absolute right-0 top-[38px] w-max h-max p-1 rounded-md shadow-xs space-y-1"
   aria-expanded="false"
 >
   <li class="relative w-full h-full block">
