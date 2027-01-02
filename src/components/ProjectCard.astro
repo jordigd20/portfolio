@@ -15,11 +15,11 @@ const { id, title, description, stack, image, imageClass, url, type } = Astro.pr
   class="group project-card hover:scale-[1.02] transition-all duration-[250ms] hover:ease-in-out ease-linear"
 >
   <div
-    class="bg-[#ecf1f4] dark:[background-color:var(--background)] dark:bg-gradient-to-r dark:from-[#273449] dark:to-[#2A4A4B] rounded-lg rounded-b-none h-full"
+    class="bg-[#ecf1f4] dark:[background-color:var(--background)] dark:bg-linear-to-r/srgb dark:from-[#273449] dark:to-[#2A4A4B] rounded-lg rounded-b-none h-full"
   >
     <a class="relative" href={url}>
       <span
-        class="absolute bg-[#1a2746] text-[#ffffff] px-3 py-0.5 rounded-md left-4 top-4 shadow scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 [transition:transform_200ms,opacity_200ms]"
+        class="absolute bg-[#1a2746] text-[#ffffff] px-3 py-0.5 rounded-md left-4 top-4 shadow-sm scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 [transition:scale_200ms,opacity_200ms]"
       >
         {type}
       </span>
@@ -48,7 +48,7 @@ const { id, title, description, stack, image, imageClass, url, type } = Astro.pr
               <span
                 role="tooltip"
                 id={`${id}-${tech.name}`}
-                class="absolute -bottom-[51px] left-1/2 -translate-x-1/2   py-1.5 px-3 text-textColor bg-[#ffffff] dark:bg-[#5b5461] rounded-md -translate-y-2 z-20 invisible peer-hover:visible opacity-0 peer-hover:opacity-100 peer-hover:translate-y-0 [transition:opacity_150ms,transform_500ms] shadow before:absolute before:w-0 before:h-0 before:left-1/2 before:top-[-8px] before:bg-transparent before:[border:solid_transparent] before:-translate-x-1/2 before:!border-t-0 before:!border-l-8 before:!border-r-8 before:!border-b-[10px] before:!border-b-[#fff] dark:before:!border-b-[#5b5461] before:hidden peer-hover:before:block"
+                class="absolute -bottom-[51px] left-1/2 -translate-x-1/2   py-1.5 px-3 text-textColor bg-[#ffffff] dark:bg-[#5b5461] rounded-md -translate-y-2 z-20 invisible peer-hover:visible opacity-0 peer-hover:opacity-100 peer-hover:translate-y-0 [transition:opacity_150ms,translate_500ms] shadow-sm before:absolute before:w-0 before:h-0 before:left-1/2 before:top-[-8px] before:bg-transparent before:[border:solid_transparent] before:-translate-x-1/2 before:!border-t-0 before:!border-l-8 before:!border-r-8 before:!border-b-[10px] before:!border-b-[#fff] dark:before:!border-b-[#5b5461] before:hidden peer-hover:before:block"
               >
                 {tech.name}
               </span>
